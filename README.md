@@ -7,6 +7,7 @@ Illustrator用の面付けスクリプトです。
 
 インストール先 
 Windows : /Program Files/Adobe/Adobe Illustrator 202×/Presets/ja_JP/スクリプト
+
 MAC : /Applications/Adobe Illustrator 202×/Presets.localized/ja_JP/Scripts/ (実機がないので、たぶんになります)
 
 
