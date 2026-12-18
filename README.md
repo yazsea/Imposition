@@ -5,9 +5,15 @@ Illustrator用の面付けスクリプトです。
 
 - [Imposition_b1.1.jsx](Imposition_b1.1.jsx)（最新版のスクリプト）
 
-Illustratorのファイル → スクリプト → その他のスクリプト から実行してください。
+インストール先 
+Windows : /Program Files/Adobe/Adobe Illustrator 202×/Presets/ja_JP/スクリプト
+MAC : /Applications/Adobe Illustrator 202×/Presets.localized/ja_JP/Scripts/ (実機がないので、たぶんになります)
 
-主な更新：任意の用紙サイズ・ユーザー用紙登録、設定の保存、プレビューの即時更新・クリック選択、1本裁／2本裁の自動判定、線色の処理方法選択。
+
+面付けしたい仕上げサイズのアートワークを選択してから、Illustrator ファイル → スクリプト から実行してください。
+
+
+b1.1 主な更新：任意の用紙サイズ・ユーザー用紙登録、設定の保存、プレビューの即時更新・クリック選択、1本裁／2本裁の自動判定、線色の処理方法選択。
 
 ## 旧版 b1.00
 
