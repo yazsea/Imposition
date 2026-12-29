@@ -2,7 +2,10 @@ Illustrator用の面付けスクリプトです。<br/>
 表示などバグがあります（修正予定）が、基本機能は使えてます。<br/>
 塗り足し3ｍｍ付けてマスクした2本裁、または1本裁のアートワークならほぼ大丈夫だと思います。<br/><br/>
 
-<p>## 最新版 b1.1</p>
+<p>## 最新版 b1.11<br/>
+<a href="Imposition_b1.11.jsx">Imposition_b1.11.jsx</a></p>
+
+<p>b1.11 主な更新：断裁方式の表示修正、線の処理方法を4択に変更、プレビューの仕上げ寸法を濃い青色の破線で最前面に表示。</p>
 
 <p>インストール先 
 Windows : /Program Files/Adobe/Adobe Illustrator 202×/Presets/ja_JP/スクリプト<br/>
@@ -14,9 +17,12 @@ MAC : /Applications/Adobe Illustrator 202×/Presets.localized/ja_JP/Scripts/ (�
 
 <p>b1.1 主な更新：任意の用紙サイズ・ユーザー用紙登録、設定の保存、プレビューの即時更新・クリック選択、1本裁／2本裁の自動判定、線色の処理方法選択。</p><br/>
 
+<p>## 旧版 b1.1<br/>
+<a href="Imposition_b1.1.jsx">Imposition_b1.1.jsx</a></p><br/>
+
 <p>## 旧版 b1.00
 - [Imposition_b1.00.jsx](Imposition_b1.00.jsx)<br/>
-- [Imposition_b1.00_Manual.pdf](Imposition_b1.00_Manual.pdf)（旧版マニュアル。b1.1の追加機能は未反映です。）</p><br/>
+- [Imposition_b1.00_Manual.pdf](Imposition_b1.00_Manual.pdf)（旧版マニュアル。b1.1以降の追加機能は未反映です。）</p><br/>
 
 ---
 
