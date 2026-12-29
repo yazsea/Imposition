@@ -17,12 +17,6 @@ MAC : /Applications/Adobe Illustrator 202×/Presets.localized/ja_JP/Scripts/ (�
 <p>b1.2 主な更新：標準用紙・ユーザー登録用紙の並べ替えと削除、用紙整理ダイアログの追加、削除確認と設定保存。登録ボタンは任意サイズ選択時のみ有効。断裁方式の表示修正、線の処理方法を4択に変更、プレビューの仕上げ寸法を濃い青色の破線で最前面に表示。</p>
 <p>b1.1 主な更新：任意の用紙サイズ・ユーザー用紙登録、設定の保存、プレビューの即時更新・クリック選択、1本裁／2本裁の自動判定、線色の処理方法選択。</p><br/>
 
-<p>## 旧版 b1.11<br/>
-<a href="Imposition_b1.11.jsx">Imposition_b1.11.jsx</a></p><br/>
-
-<p>## 旧版 b1.1<br/>
-<a href="Imposition_b1.1.jsx">Imposition_b1.1.jsx</a></p><br/>
-
 <p>## 旧版 b1.00
 - [Imposition_b1.00.jsx](Imposition_b1.00.jsx)<br/>
 - [Imposition_b1.00_Manual.pdf](Imposition_b1.00_Manual.pdf)（旧版マニュアル。b1.1以降の追加機能は未反映です。）</p><br/>
